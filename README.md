@@ -14,7 +14,7 @@ Tuck asks for no permissions, has no internet access and keeps no history. The p
 
 ## Status
 
-Version 0.1 is an early version that has run on one Mac so far, with macOS 27. If something looks wrong, [open an issue](https://github.com/AayushSharat/tuck-cat/issues) with your macOS version and what you saw.
+Version 0.2 is an early version that has run on one Mac so far, with macOS 27. If something looks wrong, [open an issue](https://github.com/AayushSharat/tuck-cat/issues) with your macOS version and what you saw.
 
 This repository holds the website and the releases. The app's source isn't published.
 
